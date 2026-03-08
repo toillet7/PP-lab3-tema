@@ -1,7 +1,7 @@
 package org.example
 
 fun main() {
-    //text generat de AI:
+    //text exemplu generat de AI:
     val textEbook = """
         Capitolul 1: Inceputul
         
